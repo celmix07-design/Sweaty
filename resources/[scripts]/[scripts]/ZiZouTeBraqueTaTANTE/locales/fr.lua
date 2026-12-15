@@ -1,0 +1,16 @@
+Locales['fr'] = {
+	['shop_robbery'] = 'braquage',
+	['press_to_rob'] = 'appuyez sur ~INPUT_CONTEXT~ ~r~pour braquer~s~ ~r~%s~s~',
+	['robbery_timer'] = 'braquage: il reste ~r~%s~s~ secondes',
+	['recently_robbed'] = 'ce magasin a déjà été braqué. Attendez ~r~%s~r~ secondes.',
+	['rob_in_prog'] = '~r~Braquage en cours à: ~r~%s~s~',
+	['started_to_rob'] = 'vous avez commencé à braquer ~r~%s~s~',
+	['alarm_triggered'] = 'l\'alarme a été déclenchée',
+	['robbery_complete'] = '~r~Braquage terminé~s~. Vous avez ~r~volé~s~ ~g~$%s~s~',
+	['robbery_complete_at'] = '~r~Braquage terminé à: ~r~%s~s~',
+	['robbery_cancelled'] = 'le braquage va être annulé, vous ne gagnerez rien!',
+	['robbery_cancelled_at'] = '~r~Braquage annulé à: ~r~%s~s~',
+	['min_police'] = 'il faut minimum ~r~%s policiers~s~ en ville pour braquer.',
+	['robbery_already'] = '~r~Un braquage est déjà en cours.',
+	['no_threat'] = 'vous devez avoir une arme en main',
+}

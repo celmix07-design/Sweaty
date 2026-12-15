@@ -1,0 +1,69 @@
+<html><head>
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <script src="nui://game/ui/jquery.js" type="text/javascript"></script>
+<script src="gauge.min.js"></script>
+  <script src="script.js" type="text/javascript"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+  <filter id="blur2">
+    <feGaussianBlur stdDeviation="20 0"></feGaussianBlur>
+  </filter>
+  <filter id="blur3">
+    <feGaussianBlur stdDeviation="11 0"></feGaussianBlur>
+  </filter>
+</defs>
+</svg>
+  <div id="container" style="display: block;">
+
+<canvas id="rpmshow" data-type="radial-gauge" data-width="320" data-height="320" data-units="" data-title="false" data-min-value="0" data-max-value="9" data-value="0.00" data-animate-on-init="true" data-major-ticks="0,40,80,120,160,200,240,280,310,.50" data-minor-ticks="4" data-stroke-ticks="true" data-highlights="[
+    { &quot;from&quot;: 0, &quot;to&quot;: 9, &quot;color&quot;: &quot;rgba(255, 255, 255, 0.75)&quot; }
+  ]" data-highlights-width="3" data-color-major-ticks="rgba(255, 255, 255, 0.75)" data-color-minor-ticks="rgba(255, 255, 255, 0.75)" data-color-units="rgba(255, 255, 255, 0.75)" data-color-numbers="rgba(255, 255, 255, 0.75)" data-value-box="false" data-animated-value="true" data-borders="false" data-border-shadow-width="4" data-needle-type="none" data-needle-width="0" data-needle-circle-size="0" data-needle-shadow="false" data-needle-circle-outer="true" data-needle-circle-inner="false" data-needle-start="25" data-color-needle-circle-outer="rgba(0,0,0,0)" data-color-needle-circle-inner="rgba(0,0,0,0)" data-ticks-angle="290" data-start-angle="35" data-ticks-width="2" data-ticks-height="2" data-ticks-width-minor="1" data-value-box-width="45" data-font-numbers="Gilroy-BoldItalic" data-font-value="Gilroy-BoldItalic" data-font-numbers-size="18" width="320" height="320" style="width: 320px; height: 320px; visibility: visible;"></canvas>
+
+
+      <svg class="circle" width="320" height="320">
+          <circle class="progress-speed" stroke="url(#gradient)" stroke-width="9" fill="transparent" r="150" cx="160" cy="160" stroke-dasharray="630 180" stroke-dashoffset="0" style="stroke-dasharray: 942.478, 942.478; stroke-dashoffset: -942.478;"></circle>
+          <defs>
+            <linearGradient id="gradient">
+              <stop offset="30%" stop-color="rgb(255, 0 , 0)"></stop>
+              <stop offset="100%" stop-color="rgb(255, 255, 255)"></stop>
+            </linearGradient>
+          </defs>
+      </svg>
+
+<img class="fuel-img images-oth" style="height: 25px;" src="assets/fuel.png">
+
+<div class="fuel">
+  <div class="surfuel" style="width: 65%;"></div>
+</div>
+
+<div class="speed">
+  <div class="speeddisplay"><span class="gray">0</span><span class="gray">0</span><span class="gray">0</span></div>
+  <p class="kmh">KM/H</p>
+</div>
+
+  </div>
+
+<script type="text/javascript">
+if (!Array.prototype.forEach) {
+Array.prototype.forEach = function(cb) {
+var i = 0, s = this.length;
+for (; i < s; i++) {
+  cb && cb(this[i], i, this);
+}
+}
+}
+document.fonts && document.fonts.forEach(function(font) {
+font.loaded.then(function() {
+if (font.family.match(/Gilroy-BoldItalic/)) {
+  document.gauges.forEach(function(gauge) {
+    gauge.update();
+    gauge.options.renderTo.style.visibility = 'visible';
+  });
+}
+});
+});
+</script>
+
+</body></html>

@@ -1,0 +1,11 @@
+{
+    "webhookUrl": "https://discordapp.com/api/webhooks/1352602229114273824/yd3BtFEdqm1EElMxbJWaJ70_A9WVxdV5K5wrhMEQ7aOZYrQ7yOw7GMvH20jQgCGv9y6I",
+    "framework": "es_extended",
+    "commandName": "screenshot",
+    "commandPermission": "request.screenshot",
+    "hiddenIdentifiers": [],
+    "screenshotOptions": {
+        "encoding": "jpg",
+        "quality": 0.92
+    }
+}

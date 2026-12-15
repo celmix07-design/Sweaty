@@ -1,0 +1,11 @@
+# Secrets : clé de licence, mots de passe
+server.cfg
+
+# Données des joueurs
+*.sql
+*.db
+
+# Fichiers générés
+cache/
+*.log
+node_modules/

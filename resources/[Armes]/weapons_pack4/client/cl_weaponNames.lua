@@ -1,0 +1,12 @@
+    
+CreateThread(function()
+    AddTextEntry("WEAPON_PISTOLWHITE", "Pistolet White")
+    AddTextEntry("WEAPON_PISTOLBLACK", "Pistolet Black")
+    AddTextEntry("WEAPON_PISTOLPOKA", "Pistolet Poka")
+    AddTextEntry("WEAPON_PISTOLCALIBRE50", "Pistolet Custom 50")
+    AddTextEntry("WEAPON_KERTUS", "Kertus")
+    AddTextEntry("WEAPON_AWPMK02", "AWP")
+    AddTextEntry("WEAPON_AKMK01", "AKMK01")
+    AddTextEntry("WEAPON_VANDALEX", "VandalEX")
+    AddTextEntry("WEAPON_MENACE", "Menace")
+end)

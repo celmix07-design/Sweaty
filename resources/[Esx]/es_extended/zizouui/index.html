@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading Screen sweatylifeRP</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const musicList = [
+          'assets/music/load1.mp3',
+          'assets/music/load2.mp3',
+          'assets/music/load3.mp3'
+        ];
+        
+        const randomIndex = Math.floor(Math.random() * musicList.length);
+        const randomMusic = musicList[randomIndex];
+        
+        const audioElement = document.getElementById('music');
+        audioElement.src = randomMusic;
+      });
+    </script>
+    <audio id="music" src="" autoplay="true" hidden="true" loop="true"></audio>
+
+    <div class="General">
+      <div id="player-control-container">
+        <div id="player-control">
+          <img id="volume-icon" src="assets/images/volume-low.png" onclick="rangeAffect(0)">
+          <input id="volume-slider" type="range" min="0" max="1" step=".05" value="0.5" onmousemove="rangeAffect(this.value)">
+        </div>
+      </div>
+      <div class="titleBox">
+        <img src="./assets/images/logo.png" alt="" class="Logo" />
+        <div class="titleTextBox">
+          <h2 class="titleText">SWEATYLIFE RP</h2>
+          <p class="titleSubText">BIENVENUE</p>
+        </div>
+      </div>
+      <div class="bottomSide">
+        <div class="infoBox">
+          <h2 class="infoText">SWEATYLIFE ROLEPLAY!</h2>
+          <p class="infoSubText">
+            Bienvenue à vous sur SweatyLifeRP. Nous espérons que cette version vous plaira.
+            Notre équipe est dévouée à rendre votre expérience de jeu inoubliable.
+            Profitez pleinement de votre aventure sur sweatylifeRP. Bon jeu à tous !
+          </p>
+        </div>
+        <div class="buttonSide">
+          <div class="buttonBox" onclick="window.invokeNative('openUrl', 'https:\/\/discord.gg/sweatylife')">
+            <div class="buttonLine"></div>
+            <img src="./assets/images/discord.png" alt="Discord" class="buttonImg" />
+            <h2 class="buttonText" style="text-transform: uppercase;">DISCORD</h2>
+            <p class="buttonSubText">discord.gg/sweatylife</p>
+          </div>
+          <div class="buttonBox" onclick="window.invokeNative('openUrl', 'https:\/\/sweatylife.tebex.io')">
+            <div class="buttonLine"></div>
+            <img src="./assets/images/market.png" alt="Boutique" class="buttonImg" />
+            <h2 class="buttonText" style="text-transform: uppercase;">BOUTIQUE</h2>
+            <p class="buttonSubText">sweatylife.tebex.io</p>
+          </div>
+          <div class="buttonBox" onclick="window.invokeNative('openUrl', 'https:\/\/sweat-life-fa-or-reglement.gitbook.io/rp')">
+            <div class="buttonLine"></div>
+            <img src="./assets/images/rules.png" alt="Règles" class="buttonImg" />
+            <h2 class="buttonText" style="text-transform: uppercase;">règlement</h2>
+            <p class="buttonSubText">reglement.sweatyliferp.fr</p>
+          </div>
+          <div class="buttonBox" onclick="window.invokeNative('openUrl', 'https:\/\/tiktok.com/@sweatylifefa')">
+            <div class="buttonLine"></div>
+            <img src="./assets/images/tiktok.png" alt="TikTok" class="buttonImg" />
+            <h2 class="buttonText"  style="text-transform: uppercase;">TIKTOK</h2>
+            <p class="buttonSubText">tiktok.com/@sweatylifefa</p>
+          </div>
+        </div>
+      </div>
+      <div class="loadSide">
+        <div class="loadTextBox">
+          <div class="loadText">
+            <div class="loadingProgress">
+              <div class="spinner-10"></div>
+            </div>
+            Loading!
+          </div>
+          <p class="loadSubText" id="stageloading">Chargement des fivem assest...</p>
+        </div>
+        <div class="loadProgress">
+          <div class="loadBG">
+            <div class="load"></div>
+            <div class="loadLine"></div>
+          </div>
+        </div>
+      </div>
+      </div>
+      <img src="./assets/images/leftBottomEffect.png" alt="" class="leftBottomEffect imgefct" />
+      <img src="./assets/images/leftTopEffect.png" alt="" class="leftTopEffect imgefct" />
+      <img src="./assets/images/rightopEffect.png" alt="" class="rightTopEffect imgefct" />
+      <img src="./assets/images/character.png" class="character imgefct" />
+      <img src="./assets/images/rightEffect.png" alt="" class="rightEffect imgefct" />
+      <img src="./assets/images/bg.png" alt="" class="Bg" />
+      <img src="./assets/images/rightBottomEffect.png" alt="" class="rightBottomffect imgefct">
+    </div>
+    <script src="./assets/scripts/script.js"></script>
+  </body>
+</html>

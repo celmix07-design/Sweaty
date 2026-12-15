@@ -1,0 +1,33 @@
+fx_version 'adamant'
+
+shared_script "@SecureServe/src/module/module.lua"
+shared_script "@SecureServe/src/module/module.js"
+file "@SecureServe/secureserve.key"
+game 'gta5'
+
+
+shared_script 'shared.lua'
+
+client_scripts {
+    -- ↓ RageUI ↓ --
+    "src/RMenu.lua",
+    "src/menu/RageUI.lua",
+    "src/menu/Menu.lua",
+    "src/menu/MenuController.lua",
+    "src/components/*.lua",
+    "src/menu/elements/*.lua",
+    "src/menu/items/*.lua",
+    "src/menu/panels/*.lua",
+    "src/menu/panels/*.lua",
+    "src/menu/windows/*.lua"
+}
+
+client_scripts {
+    'builder.lua',
+    'client.lua'
+}
+
+server_scripts {
+    '@mysql-async/lib/MySQL.lua',
+    'server.lua'
+}

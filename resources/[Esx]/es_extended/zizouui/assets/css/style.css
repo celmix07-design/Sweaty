@@ -1,0 +1,678 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap");
+
+@font-face {
+  font-family: GilroyMedium;
+  src: url(../fonts/Gilroy-Medium_0.ttf);
+  font-style: normal;
+}
+
+@font-face {
+  font-family: GilroySBold;
+  src: url(../fonts/Gilroy-SemiBold_0.ttf);
+  font-style: normal;
+}
+
+@font-face {
+  font-family: GilroyRegular;
+  src: url(../fonts/Gilroy-Medium_0.ttf);
+  font-style: normal;
+}
+
+@font-face {
+  font-family: GilroyBold;
+  src: url(../fonts/Gilroy-Bold_0.ttf);
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Agency FBS";
+  src: url(../fonts/AGENCYB.TTF);
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-image: url(../img/deletebg.png);
+  background-size: cover;
+  overflow: hidden;
+}
+
+#player-control-container {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  top: 25px;
+  left: 44.65%;
+  position: absolute;
+  z-index: 10;
+}
+
+#player-control {
+  display: flex;
+  align-items: center;
+}
+
+#player-control img {
+  width: 26px;
+  height: 26px;
+  margin-right: 8px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  cursor: pointer;
+  width: 160px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 10px;
+  width: 10px;
+  border-radius: 10px;
+  border: 1px solid rgb(215, 215, 215);
+  background-color: rgb(255, 255, 255);
+}
+
+.General {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4.2708vw;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.92);
+}
+
+.Bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+}
+
+.rightEffect {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  object-fit: cover;
+  width: 55.2083vw;
+}
+
+.character {
+  position: absolute;
+  right: 0;
+  z-index: 5;
+  width: 50vw;
+  height: 100%;
+  bottom: 0;
+  object-fit: cover;
+  transition: 1000ms ease-in-out;
+}
+
+.character:hover {
+  transform: scale(1.05);
+}
+
+.leftBottomEffect {
+  z-index: 3;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 34.2708vw;
+  height: 27.5vw;
+  object-fit: cover;
+}
+
+.leftTopEffect {
+  width: 56.3542vw;
+  height: 35.5729vw;
+  object-fit: cover;
+  z-index: 3;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.rightTopEffect {
+  height: 44.1146vw;
+  width: 61.6146vw;
+  object-fit: cover;
+  z-index: 3;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.rightBottomffect {
+  z-index: 1;
+  position: absolute;
+  width: 39.375vw;
+  height: 41.4583vw;
+  object-fit: cover;
+  bottom: 0;
+  right: 9.375vw;
+}
+
+.titleBox {
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  gap: 0.9375vw;
+}
+
+.titleTextBox {
+  gap: 0.2214vw;
+  display: flex;
+  flex-direction: column;
+}
+
+.titleText {
+  color: #15b101;
+  text-shadow: 0px 0px 5.0843vw rgba(2, 66, 2, 0.75);
+  font-family: "Agency FBS";
+  font-size: 3.8778vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 90%; /* 67.008px */
+}
+
+.titleSubText {
+  color: #fff;
+  font-family: "Agency FBS";
+  font-size: 2.4741vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 90%; /* 42.753px */
+}
+
+.Logo {
+  width: 7.8125vw;
+  height: 8.2624vw;
+  object-fit: contain;
+  object-position: center;
+}
+
+.bottomSide {
+  z-index: 89;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4583vw;
+}
+
+.infoBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7292vw;
+}
+
+.infoText {
+  pointer-events: none;
+  color: #fff;
+  font-family: GilroyBold;
+  font-size: 2.0785vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 90%; /* 35.917px */
+}
+
+.infoSubText {
+  color: rgba(255, 255, 255, 0.38);
+  font-family: GilroyRegular;
+  font-size: 1.0417vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 166%; /* 33.2px */
+  width: 40.3854vw;
+  pointer-events: none;
+}
+
+.buttonSide {
+  padding: 1.9271vw;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 44.4271vw;
+  height: fit-content;
+  border-radius: 0.8333vw;
+  border: 0.0521vw solid rgba(255, 255, 255, 0.38);
+  row-gap: 1.8229vw;
+}
+
+.buttonBox {
+  padding-left: 6.9271vw;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4844vw;
+  justify-content: center;
+  position: relative;
+  width: 19.5313vw;
+  height: 6.5625vw;
+  border-radius: 0.3646vw;
+  background: linear-gradient(
+      270deg,
+      rgba(255, 132, 59, 0) 33.6%,
+      rgba(1, 126, 1, 0.61) 100%
+    ),
+    rgba(0, 102, 22, 0.1);
+
+  transition: 200ms ease-in-out;
+}
+
+.buttonBox:hover {
+  cursor: pointer;
+  background: linear-gradient(
+      270deg,
+      rgba(255, 132, 59, 0) 33.6%,
+      rgba(1, 126, 1, 0.61) 100%
+    ),
+    rgba(1, 75, 11, 0.38);
+}
+
+.buttonBox:hover .buttonLine {
+  height: 80%;
+}
+
+.buttonBox::before {
+  content: "";
+  position: absolute;
+  display: flex;
+  top: -0.3646vw;
+  left: -0.3646vw;
+  right: -0.3646vw;
+  bottom: -0.3646vw;
+  border-radius: 0.6771vw; /*1*/
+  border: 0.0521vw solid transparent; /*2*/
+  background: linear-gradient(90deg, #18be02 0%, rgba(192, 126, 255, 0) 100%)
+    border-box; /*3*/
+  -webkit-mask: /*4*/ linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor; /*5'*/
+  mask-composite: exclude; /*5*/
+}
+
+.buttonLine {
+  position: absolute;
+  left: -0.45vw;
+  background: #18be02;
+  width: 0.4688vw;
+  height: 55%;
+  box-shadow: 0px 0.2083vw 1.1667vw 0px #18be02;
+  transition: 200ms ease-in-out;
+}
+
+.buttonBox {
+  text-decoration: none;
+}
+
+.buttonText {
+  z-index: 3;
+  color: #18be02;
+  font-family: "Agency FBS";
+  font-size: 2.1436vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 90%; /* 37.042px */
+  transition: 200ms ease-in-out;
+  text-decoration: none;
+}
+
+.buttonSubText {
+  z-index: 3;
+  color: rgba(1, 126, 1, 0.61);
+
+  font-family: GilroyMedium;
+  font-size: 1.0058vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 20.836px */
+  transition: 200ms ease-in-out;
+  text-decoration: none;
+}
+
+.buttonBox:hover .buttonText {
+  color: white;
+}
+
+.buttonBox:hover .buttonSubText {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.buttonBox:hover .buttonImg {
+  transform: scale(1.1);
+}
+
+.buttonImg {
+  height: 100%;
+  position: absolute;
+  left: 0;
+  width: 9vw;
+  object-fit: cover;
+  object-position: center;
+  transition: 200ms ease-in-out;
+}
+
+.loadSide {
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6771vw;
+}
+
+.loadTextBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4427vw;
+}
+
+.loadText {
+  display: flex;
+  align-items: center;
+  gap: 0.4167vw;
+  color: #fff;
+  font-family: GilroySBold;
+  font-size: 1.0417vw;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 90%; /* 18px */
+}
+
+.loadSubText {
+  color: rgba(255, 255, 255, 0.59);
+  font-family: GilroyRegular;
+  font-size: 0.7292vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 90%; /* 12.6px */
+}
+
+.loadProgress {
+  display: flex;
+  align-items: flex-end;
+  width: 58.8542vw;
+  height: 0.7292vw;
+  background: rgba(31, 117, 4, 0.3);
+  backdrop-filter: blur(0.8151vw);
+}
+
+.loadBG {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 0.7292vw;
+  width: var(--width, 0%);
+  transition: width 0.3s ease-in-out;
+}
+
+.load {
+  display: flex;
+  align-items: center;
+  z-index: 10;
+  width: 100%;
+  position: relative;
+  height: 0.7292vw;
+  background: radial-gradient(
+      8.58% 207.14% at 100% 50%,
+      #fff 0%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(283deg, #1b7c03 18.21%, #015e10 118.61%);
+  box-shadow: 0px 0px 3.9583vw 0.0521vw rgba(0, 92, 35, 0.64);
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+}
+
+.load::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.5) 100%
+  );
+  transform: skewX(-20deg);
+  animation: shine 2.3s infinite;
+}
+
+@keyframes shine {
+  0% {
+    left: -100%;
+  }
+  50% {
+    left: 100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.loadLine {
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  width: 0.2083vw;
+  height: 1.4583vw;
+  background: #fff;
+  right: 0;
+}
+
+.loadLine::before {
+  bottom: -1.5vw;
+  content: var(--percents, "0%");
+  position: absolute;
+  height: 1.0938vw;
+  padding: 0vw 0.4167vw;
+  border-radius: 0.1563vw;
+  background: #fff;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: GilroyBold;
+  font-size: 0.625vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 90%; /* 10.8px */
+}
+
+.loadingProgress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner-10 {
+  width: 1vw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 0.2vw solid #ffffff;
+  animation: s10-1 0.8s infinite linear alternate, s10-2 1.6s infinite linear;
+}
+
+@keyframes s10-1 {
+  0% {
+    clip-path: polygon(50% 50%, 0 0, 50% 0%, 50% 0%, 50% 0%, 50% 0%, 50% 0%);
+  }
+  12.5% {
+    clip-path: polygon(
+      50% 50%,
+      0 0,
+      50% 0%,
+      100% 0%,
+      100% 0%,
+      100% 0%,
+      100% 0%
+    );
+  }
+  25% {
+    clip-path: polygon(
+      50% 50%,
+      0 0,
+      50% 0%,
+      100% 0%,
+      100% 100%,
+      100% 100%,
+      100% 100%
+    );
+  }
+  50% {
+    clip-path: polygon(
+      50% 50%,
+      0 0,
+      50% 0%,
+      100% 0%,
+      100% 100%,
+      50% 100%,
+      0% 100%
+    );
+  }
+  62.5% {
+    clip-path: polygon(
+      50% 50%,
+      100% 0,
+      100% 0%,
+      100% 0%,
+      100% 100%,
+      50% 100%,
+      0% 100%
+    );
+  }
+  75% {
+    clip-path: polygon(
+      50% 50%,
+      100% 100%,
+      100% 100%,
+      100% 100%,
+      100% 100%,
+      50% 100%,
+      0% 100%
+    );
+  }
+  100% {
+    clip-path: polygon(
+      50% 50%,
+      50% 100%,
+      50% 100%,
+      50% 100%,
+      50% 100%,
+      50% 100%,
+      0% 100%
+    );
+  }
+}
+@keyframes s10-2 {
+  0% {
+    transform: scaleY(1) rotate(0deg);
+  }
+  49.99% {
+    transform: scaleY(1) rotate(135deg);
+  }
+  50% {
+    transform: scaleY(-1) rotate(0deg);
+  }
+  100% {
+    transform: scaleY(-1) rotate(-135deg);
+  }
+}
+
+.General div {
+  opacity: 0; /* Başlangıçta görünmez */
+  animation: spookyFadeIn 1s forwards; /* Yeni animasyonu uygula ve sonsuz döngüde devam et */
+}
+
+/* Her div için farklı gecikmeler ayarlamak için bir sınıf ekleyin */
+.General div:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.General div:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.General div:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.General div:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+/* Cadılar Bayramı'na özel animasyon tanımlanıyor */
+@keyframes spookyFadeIn {
+  0% {
+    opacity: 0; /* Başlangıçta görünmez */
+    transform: scale(0.5) rotate(-30deg); /* Küçük ve döner */
+  }
+  50% {
+    opacity: 0.5; /* Yarı görünür */
+    transform: scale(1.1) rotate(15deg); /* Büyür ve döner */
+  }
+  100% {
+    opacity: 1; /* Tam görünür */
+    transform: scale(1) rotate(0deg); /* Normal boyuta döner */
+  }
+}
+
+/* Cadılar Bayramı'na özel sürekli animasyon tanımlanıyor */
+@keyframes spookyAnimation {
+  0% {
+    transform: scale(1); /* Normal boyut */
+  }
+  50% {
+    transform: scale(1.1); /* Büyür */
+  }
+  100% {
+    transform: scale(1); /* Normal boyuta döner */
+  }
+}
+
+.imgefct {
+  opacity: 0; /* Başlangıçta görünmez */
+  animation: imageFadeIn 1s forwards; /* Yeni animasyonu uygula */
+}
+
+/* Her imge için farklı gecikmeler ayarlamak için bir sınıf ekleyin */
+.imgefct:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.imgefct:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.imgefct:nth-child(3) {
+  animation-delay: 0.6s;
+}
+.imgefct:nth-child(4) {
+  animation-delay: 0.8s;
+}
+
+/* Resim açılış animasyonu tanımlanıyor */
+@keyframes imageFadeIn {
+  0% {
+    opacity: 0; /* Başlangıçta görünmez */
+    transform: scale(0.5); /* Küçük */
+  }
+  50% {
+    opacity: 0.5; /* Yarı görünür */
+    transform: scale(1.1); /* Büyür */
+  }
+  100% {
+    opacity: 1; /* Tam görünür */
+    transform: scale(1); /* Normal boyuta döner */
+  }
+}

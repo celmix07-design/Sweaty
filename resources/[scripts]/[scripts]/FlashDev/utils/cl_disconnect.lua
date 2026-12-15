@@ -1,0 +1,66 @@
+local cached_players = {}
+
+
+RegisterNetEvent("utils:playerDisconnect")
+AddEventHandler("utils:playerDisconnect", function(player, info)
+    cached_players[player] = info
+    StartLoop(player)
+end)
+
+
+function StartLoop(player)
+    Citizen.CreateThread(function()
+        Wait(60*1000)
+        if cached_players[player] ~= nil then
+            cached_players[player] = nil
+        end
+    end)
+end
+
+local function DrawText3DSecond(x,y,z, text)
+    local onScreen,_x,_y = World3dToScreen2d(x,y,z)
+    SetTextScale(0.30, 0.30)
+    SetTextFont(4)
+    SetTextProportional(0)
+    SetTextColour(135, 0, 255, 215)
+    SetTextEntry("STRING")
+    SetTextCentre(1)
+    AddTextComponentString(text)
+    DrawText(_x,_y)
+end
+
+local function DrawText3D(x,y,z, text)
+    local onScreen,_x,_y=World3dToScreen2d(x,y,z)
+    SetTextScale(0.30, 0.30)
+    SetTextFont(4)
+    SetTextProportional(0)
+    SetTextColour(255, 255, 255, 215)
+    SetTextEntry("STRING")
+    SetTextCentre(1)
+    AddTextComponentString(text)
+    DrawText(_x,_y)
+end
+
+Citizen.CreateThread(function()
+    while true do
+        local pPed = PlayerPedId()
+        local pCoords = GetEntityCoords(pPed)
+        local pNear = false
+
+        for k,v in pairs(cached_players) do
+            if #(v.pos - pCoords) < 5 then
+                pNear = true
+                DrawText3DSecond(v.pos.x, v.pos.y, v.pos.z+0.10, "Un joueur a quitté ".. ServerConfig.serverName)
+
+                DrawText3D(v.pos.x, v.pos.y, v.pos.z, "~s~[~b~ "..v.uuid.." - "..k.." ~s~] "..v.name.."\nRaison: "..v.res) 
+            end
+        end
+
+
+        if pNear then
+            Wait(1)
+        else
+            Wait(1000)
+        end
+    end
+end)
