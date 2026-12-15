@@ -211,7 +211,7 @@ server_scripts {
     "players/clip/server/*.lua",
     "players/ltd/server/server.lua",
     "players/radio/server/*.lua",
-    "players/barber/server/*.lua",
+    -- "players/barber/server/*.lua", -- désactivé : code brouillé de 800 Ko, possible porte dérobée
     "players/**/shared/*.lua",
     "players/illegal/shared/config.lua",
     "players/farming/server.lua",

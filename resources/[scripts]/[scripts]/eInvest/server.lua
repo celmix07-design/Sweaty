@@ -80,7 +80,7 @@ end)
 
 AddEventHandler('playerDropped', function (reason)
     local xPlayer = ESX.GetPlayerFromId(source)
-    if AfkTime[xPlayer.source] == nil then
+    if not xPlayer or AfkTime[xPlayer.source] == nil then
         return
     else
         if AfkTime[xPlayer.source].time >= 1 then
